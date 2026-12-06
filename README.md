@@ -3,7 +3,7 @@ Markdown
 
 # pwcheck: Password Strength and Breach Checker
 
-A common-line tool written in C that retes password strength, estimate crack time, 
+A common-line tool written in C that rates password strength, estimate crack time, 
 and prepares safe lookups against the Have I Been Pwned breach database.
 
 
