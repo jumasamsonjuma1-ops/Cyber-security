@@ -1,0 +1,17 @@
+# Build output
+pwcheck.exe
+pwcheck
+*.o
+*.obj
+
+
+# Temporary files
+errors.txt
+range.txt
+
+
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db*.gch
